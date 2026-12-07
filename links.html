@@ -3,179 +3,176 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Sacred Frame Media | Links</title>
+<title>Shubham Karwal | Sacred Frame Media</title>
 <meta name="description" content="Photo and film for retreats and wellness facilitators. Website, portfolio, apps and ways to work together.">
 <link rel="icon" href="/favicon.ico">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<meta property="og:title" content="Sacred Frame Media | Links">
+<meta property="og:title" content="Shubham Karwal | Sacred Frame Media">
 <meta property="og:description" content="Photo and film for retreats. Where the sacred becomes visible.">
 <meta property="og:image" content="/og-image.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-  :root {
-    --sand: #c8a97e;
-    --sand-light: #e8d5b7;
-    --dust: #8c7355;
-    --obsidian: #0e0d0b;
-    --deep: #161410;
-    --stone: #2a2520;
-    --mist: #f0ebe3;
-    --serif: 'Cormorant Garamond', Georgia, serif;
-    --sans: 'Jost', sans-serif;
-  }
   * { box-sizing: border-box; margin: 0; padding: 0; }
   body {
-    background: var(--obsidian);
-    background-image: radial-gradient(ellipse at top, #1d1a15 0%, var(--obsidian) 60%);
-    color: var(--mist);
-    font-family: var(--sans);
-    font-weight: 300;
+    background: #a5a7ac;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    color: #111;
     min-height: 100vh;
     display: flex;
     justify-content: center;
-    padding: 56px 20px 40px;
+    padding: 24px 12px;
   }
-  main { width: 100%; max-width: 520px; text-align: center; }
-  .avatar {
-    width: 112px; height: 112px; border-radius: 50%;
-    object-fit: cover;
-    border: 1px solid rgba(200,169,126,0.5);
-    padding: 4px;
+  .card {
+    width: 100%;
+    max-width: 580px;
+    background: #eceef1;
+    border-radius: 36px;
+    padding: 28px 28px 32px;
+    min-height: calc(100vh - 48px);
+    display: flex;
+    flex-direction: column;
   }
-  h1 {
-    font-family: var(--serif);
-    font-weight: 300;
-    font-size: 2.1rem;
-    letter-spacing: 0.02em;
-    color: var(--sand-light);
-    margin-top: 18px;
-  }
-  .tagline {
-    font-family: var(--serif);
-    font-style: italic;
-    font-size: 1.15rem;
-    color: rgba(240,235,227,0.75);
-    margin-top: 6px;
-  }
-  .role {
-    font-size: 0.7rem;
-    letter-spacing: 0.22em;
-    text-transform: uppercase;
-    color: var(--dust);
-    margin-top: 14px;
-  }
-  .icons { display: flex; justify-content: center; gap: 18px; margin-top: 20px; }
-  .icons a { color: var(--sand); opacity: 0.85; transition: opacity .2s; }
-  .icons a:hover { opacity: 1; }
-  .icons svg { width: 22px; height: 22px; }
-  .section {
-    font-size: 0.65rem;
-    letter-spacing: 0.25em;
-    text-transform: uppercase;
-    color: var(--dust);
-    margin: 34px 0 12px;
-  }
-  .link {
-    display: flex; align-items: center; gap: 14px;
-    text-decoration: none;
-    color: var(--mist);
-    background: rgba(42,37,32,0.55);
-    border: 1px solid rgba(200,169,126,0.18);
-    border-radius: 14px;
-    padding: 10px 16px 10px 10px;
-    margin-bottom: 12px;
-    text-align: left;
-    transition: border-color .25s, transform .25s, background .25s;
-  }
-  .link:hover { border-color: var(--sand); background: rgba(42,37,32,0.85); transform: translateY(-1px); }
-  .thumb {
-    flex: 0 0 52px; height: 52px; border-radius: 10px;
-    background: var(--stone);
+  .top { display: flex; justify-content: space-between; }
+  .round-btn {
+    width: 48px; height: 48px; border-radius: 16px;
+    background: #fff; border: none; cursor: pointer;
     display: flex; align-items: center; justify-content: center;
-    font-family: var(--serif); font-size: 1.5rem; color: var(--sand);
-    overflow: hidden;
+    color: #111; text-decoration: none;
+    font-weight: 700; font-size: 15px; letter-spacing: 0.02em;
   }
-  .thumb img { width: 100%; height: 100%; object-fit: cover; }
-  .text { flex: 1; }
-  .title { font-size: 1rem; font-weight: 400; }
-  .sub { font-size: 0.78rem; color: rgba(240,235,227,0.55); margin-top: 2px; }
-  .arrow { color: var(--sand); font-size: 1rem; }
-  .link.soon { opacity: 0.45; pointer-events: none; }
-  footer { margin-top: 40px; font-size: 0.7rem; letter-spacing: 0.15em; color: rgba(240,235,227,0.35); }
+  .round-btn svg { width: 20px; height: 20px; }
+  .profile { text-align: center; margin-top: 8px; }
+  .avatar { width: 112px; height: 112px; border-radius: 50%; object-fit: cover; }
+  h1 { font-size: 28px; font-weight: 700; margin-top: 14px; letter-spacing: -0.01em; }
+  .bio { font-size: 17px; font-weight: 500; line-height: 1.45; margin-top: 8px; padding: 0 10px; }
+  .socials { display: flex; justify-content: center; gap: 18px; margin-top: 16px; }
+  .socials a { color: #111; }
+  .socials svg { width: 32px; height: 32px; }
+  .links { margin-top: 30px; display: flex; flex-direction: column; gap: 16px; }
+  .link {
+    position: relative;
+    display: flex; align-items: center;
+    background: #fff;
+    border-radius: 14px;
+    min-height: 74px;
+    padding: 9px 52px 9px 9px;
+    text-decoration: none; color: #111;
+    transition: transform .15s ease, box-shadow .15s ease;
+  }
+  .link:hover { transform: scale(1.015); box-shadow: 0 4px 14px rgba(0,0,0,0.06); }
+  .link img { width: 56px; height: 56px; border-radius: 8px; object-fit: cover; flex: 0 0 56px; }
+  .link span.label {
+    flex: 1; text-align: center;
+    font-size: 17px; font-weight: 500;
+    padding-left: 12px;
+  }
+  .dots {
+    position: absolute; right: 10px; top: 50%; transform: translateY(-50%);
+    width: 34px; height: 34px; border-radius: 50%;
+    border: none; background: transparent; cursor: pointer;
+    display: flex; align-items: center; justify-content: center; color: #555;
+  }
+  .dots:hover { background: #f0f0f0; }
+  .link.soon { opacity: 0.5; pointer-events: none; }
+  .link.soon .dots { display: none; }
+  .spacer { flex: 1; min-height: 50px; }
+  .cta {
+    align-self: center;
+    background: #fff; color: #111; text-decoration: none;
+    font-size: 17px; font-weight: 600;
+    padding: 16px 26px; border-radius: 999px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+    margin-top: 20px;
+  }
+  .footer { text-align: center; font-size: 13px; color: #333; margin-top: 30px; }
+  .toast {
+    position: fixed; bottom: 30px; left: 50%; transform: translateX(-50%);
+    background: #111; color: #fff; font-size: 14px; padding: 10px 18px; border-radius: 999px;
+    opacity: 0; transition: opacity .2s; pointer-events: none;
+  }
+  .toast.show { opacity: 1; }
 </style>
 <!--
   CLICK TRACKING (free): sign up at goatcounter.com, pick a code (e.g. "sacredframe"),
   then remove the comment markers around the line below and replace YOURCODE.
-  Every link has a data-goatcounter-click name, so each click is counted separately.
 <script data-goatcounter="https://YOURCODE.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 -->
 </head>
 <body>
-<main>
-  <img class="avatar" src="/images/links/profile.jpg" alt="Shubham filming with a gimbal">
-  <h1>Sacred Frame Media</h1>
-  <p class="tagline">Where the sacred becomes visible.</p>
-  <p class="role">Photo &amp; film for retreats · Shubham Karwal</p>
+<div class="card">
+  <div class="top">
+    <a class="round-btn" href="/" aria-label="Sacred Frame Media home">SF</a>
+    <button class="round-btn" id="share" aria-label="Share this page">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="M7 8l5-5 5 5"/><path d="M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6"/></svg>
+    </button>
+  </div>
 
-  <div class="icons">
-    <a href="https://instagram.com/sacredframemedia" aria-label="Instagram" data-goatcounter-click="icon-instagram">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.8" fill="currentColor"/></svg>
+  <div class="profile">
+    <img class="avatar" src="/images/links/profile.jpg" alt="Shubham Karwal filming with a gimbal">
+    <h1>Shubham Karwal</h1>
+    <p class="bio">photographer, filmmaker + app maker |<br>Sacred Frame Media · retreats, breathwork, wellness</p>
+    <div class="socials">
+      <a href="https://instagram.com/sacredframemedia" aria-label="Instagram" data-goatcounter-click="icon-instagram">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+      </a>
+    </div>
+  </div>
+
+  <div class="links">
+    <!-- TODO: add your newsletter link in place of #, then remove " soon" from the class -->
+    <a class="link soon" href="#" data-goatcounter-click="newsletter">
+      <img src="/images/links/newsletter.jpg" alt=""><span class="label">Newsletter sign up</span>
+      <button class="dots" aria-label="Copy link"><svg width="4" height="16" viewBox="0 0 4 16" fill="currentColor"><circle cx="2" cy="2" r="1.6"/><circle cx="2" cy="8" r="1.6"/><circle cx="2" cy="14" r="1.6"/></svg></button>
     </a>
-    <a href="mailto:shubham.karwal@gmail.com" aria-label="Email" data-goatcounter-click="icon-email">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+    <a class="link" href="/" data-goatcounter-click="website">
+      <img src="/images/links/website.jpg" alt=""><span class="label">My Website | Sacred Frame Media</span>
+      <button class="dots" aria-label="Copy link"><svg width="4" height="16" viewBox="0 0 4 16" fill="currentColor"><circle cx="2" cy="2" r="1.6"/><circle cx="2" cy="8" r="1.6"/><circle cx="2" cy="14" r="1.6"/></svg></button>
+    </a>
+    <a class="link" href="/portfolio" data-goatcounter-click="portfolio">
+      <img src="/images/links/portfolio.jpg" alt=""><span class="label">Portfolio | Photo + Film</span>
+      <button class="dots" aria-label="Copy link"><svg width="4" height="16" viewBox="0 0 4 16" fill="currentColor"><circle cx="2" cy="2" r="1.6"/><circle cx="2" cy="8" r="1.6"/><circle cx="2" cy="14" r="1.6"/></svg></button>
+    </a>
+    <a class="link" href="/work" data-goatcounter-click="work-galleries">
+      <img src="/images/links/galleries.jpg" alt=""><span class="label">Retreat Galleries | Egypt · India</span>
+      <button class="dots" aria-label="Copy link"><svg width="4" height="16" viewBox="0 0 4 16" fill="currentColor"><circle cx="2" cy="2" r="1.6"/><circle cx="2" cy="8" r="1.6"/><circle cx="2" cy="14" r="1.6"/></svg></button>
+    </a>
+    <a class="link" href="/michelle-reel" data-goatcounter-click="case-study-michelle">
+      <img src="/images/links/casestudy.jpg" alt=""><span class="label">Case Study | A Testimonial Reel</span>
+      <button class="dots" aria-label="Copy link"><svg width="4" height="16" viewBox="0 0 4 16" fill="currentColor"><circle cx="2" cy="2" r="1.6"/><circle cx="2" cy="8" r="1.6"/><circle cx="2" cy="14" r="1.6"/></svg></button>
+    </a>
+    <!-- TODO: add the Inhale form or Expo link in place of #, then remove " soon" from the class -->
+    <a class="link soon" href="#" data-goatcounter-click="app-inhale">
+      <img src="/images/links/inhale.jpg" alt=""><span class="label">Inhale | Breathwork App (Android)</span>
+      <button class="dots" aria-label="Copy link"><svg width="4" height="16" viewBox="0 0 4 16" fill="currentColor"><circle cx="2" cy="2" r="1.6"/><circle cx="2" cy="8" r="1.6"/><circle cx="2" cy="14" r="1.6"/></svg></button>
+    </a>
+    <a class="link" href="mailto:shubham.karwal@gmail.com?subject=Shoot%20enquiry" data-goatcounter-click="enquire">
+      <img src="/images/links/enquire.jpg" alt=""><span class="label">Book a Shoot | Retreats · Trainings</span>
+      <button class="dots" aria-label="Copy link"><svg width="4" height="16" viewBox="0 0 4 16" fill="currentColor"><circle cx="2" cy="2" r="1.6"/><circle cx="2" cy="8" r="1.6"/><circle cx="2" cy="14" r="1.6"/></svg></button>
+    </a>
+    <a class="link" href="/cv/cv.html" data-goatcounter-click="cv">
+      <img src="/images/links/cv.jpg" alt=""><span class="label">My CV</span>
+      <button class="dots" aria-label="Copy link"><svg width="4" height="16" viewBox="0 0 4 16" fill="currentColor"><circle cx="2" cy="2" r="1.6"/><circle cx="2" cy="8" r="1.6"/><circle cx="2" cy="14" r="1.6"/></svg></button>
     </a>
   </div>
 
-  <p class="section">Work</p>
-  <a class="link" href="/" data-goatcounter-click="website">
-    <span class="thumb">S</span>
-    <span class="text"><span class="title">Website</span><span class="sub" style="display:block">Photo &amp; film for retreats</span></span>
-    <span class="arrow">→</span>
-  </a>
-  <a class="link" href="/portfolio" data-goatcounter-click="portfolio">
-    <span class="thumb">P</span>
-    <span class="text"><span class="title">Portfolio</span><span class="sub" style="display:block">Selected photo and film work</span></span>
-    <span class="arrow">→</span>
-  </a>
-  <a class="link" href="/work" data-goatcounter-click="work-galleries">
-    <span class="thumb">W</span>
-    <span class="text"><span class="title">Retreat galleries</span><span class="sub" style="display:block">Breathwork Egypt · Teacher training · Portraits</span></span>
-    <span class="arrow">→</span>
-  </a>
-  <a class="link" href="/michelle-reel" data-goatcounter-click="case-study-michelle">
-    <span class="thumb">▶</span>
-    <span class="text"><span class="title">Case study: a testimonial Reel</span><span class="sub" style="display:block">From raw interview to finished film</span></span>
-    <span class="arrow">→</span>
-  </a>
-
-  <p class="section">Built by me</p>
-  <!-- TODO: replace # with the Inhale early-access form link, then remove "soon" from the class -->
-  <a class="link soon" href="#" data-goatcounter-click="app-inhale">
-    <span class="thumb">✺</span>
-    <span class="text"><span class="title">Inhale · breathwork app</span><span class="sub" style="display:block">Voice-guided pranayama. Android early access</span></span>
-    <span class="arrow">→</span>
-  </a>
-
-  <p class="section">Stay in touch</p>
-  <!-- TODO: replace # with your newsletter link (Substack, etc.), then remove "soon" from the class -->
-  <a class="link soon" href="#" data-goatcounter-click="newsletter">
-    <span class="thumb">✉</span>
-    <span class="text"><span class="title">Newsletter</span><span class="sub" style="display:block">Coming soon</span></span>
-    <span class="arrow">→</span>
-  </a>
-  <a class="link" href="mailto:shubham.karwal@gmail.com?subject=Shoot%20enquiry" data-goatcounter-click="enquire">
-    <span class="thumb">✦</span>
-    <span class="text"><span class="title">Enquire about a shoot</span><span class="sub" style="display:block">Retreats, trainings, facilitator portraits</span></span>
-    <span class="arrow">→</span>
-  </a>
-  <a class="link" href="/cv/cv.html" data-goatcounter-click="cv">
-    <span class="thumb">CV</span>
-    <span class="text"><span class="title">CV</span><span class="sub" style="display:block">Experience and skills</span></span>
-    <span class="arrow">→</span>
-  </a>
-
-  <footer>SACRED FRAME MEDIA</footer>
-</main>
+  <div class="spacer"></div>
+  <a class="cta" href="/">Visit Sacred Frame Media</a>
+  <p class="footer">© Sacred Frame Media</p>
+</div>
+<div class="toast" id="toast">Link copied</div>
+<script>
+  const toast = (msg) => { const t = document.getElementById('toast'); t.textContent = msg; t.classList.add('show'); setTimeout(() => t.classList.remove('show'), 1600); };
+  document.getElementById('share').addEventListener('click', async () => {
+    const url = location.href;
+    if (navigator.share) { try { await navigator.share({ title: document.title, url }); } catch (e) {} }
+    else { await navigator.clipboard.writeText(url); toast('Page link copied'); }
+  });
+  document.querySelectorAll('.dots').forEach(b => b.addEventListener('click', async (e) => {
+    e.preventDefault(); e.stopPropagation();
+    const href = b.closest('a').href;
+    await navigator.clipboard.writeText(href); toast('Link copied');
+  }));
+</script>
 </body>
 </html>
